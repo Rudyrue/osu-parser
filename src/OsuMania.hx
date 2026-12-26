@@ -145,6 +145,9 @@ class OsuMania {
 			}
 		}
 
+		// this is probably not a good way of detecting offset
+		// but this is how osu exports it as so
+		// there's not really any other way
 		for (i => point in timingPoints) {
 			if (i == 0) offset = point.time;
 			point.time -= offset;
